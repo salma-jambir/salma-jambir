@@ -8,7 +8,7 @@ I'm a Software Engineering graduate from **Gollis University** (GPA 3.84) with a
 
 ### Inaga
 A digital support platform for children with neurodevelopmental disorders and their families in Somaliland.
-**Tech:** (add your stack here) · [View repository](https://github.com/salma-jambir/REPO-NAME)
+
 
 ## 🛠️ Projects
 
@@ -39,6 +39,6 @@ Python · Frontend & Backend Development · Database Management
 
 ## 📫 Contact
 - Email: salmajambir70@gmail.com
-- LinkedIn: (add your link)
+
 
 *"Learning, building, and growing one project at a time."* ✨
