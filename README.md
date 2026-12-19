@@ -68,6 +68,13 @@ Welcome to my GitHub! I'm a Software Engineering graduate from Gollis University
 
 - GitHub: https://github.com/salma-jambir
 - Portfolio: https://salma-jambir.github.io
+  
+## 📊 My GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salma-jambir&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salma-jambir&layout=compact&theme=tokyonight)
+
 
 ---
 
